@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=210&section=header&text=Aura%20Fitness%20Tracker&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Offline-First%20Flutter%20%26%20SQLite%20Fitness%20Tracking%20Dashboard&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Aura Fitness Tracker Banner" />
+<img src="assets/banner.svg" width="100%" alt="Aura Fitness Tracker Banner" />
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-Material_3-396685?style=for-the-badge&logo=flutter&logoColor=79ADAD&labelColor=21384A" alt="Flutter Material 3" />
@@ -245,6 +245,6 @@ CodeAlpha_FitnessTrackerApp/
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=110&section=footer" width="100%" alt="Aura Fitness Tracker Footer" />
+<img src="assets/footer.svg" width="100%" alt="Aura Fitness Tracker Footer" />
 
 </div>
